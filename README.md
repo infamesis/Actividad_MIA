@@ -5,7 +5,7 @@ Tres delegaciones —**UE** (AI Act), **EE. UU.** (NIST AI RMF) y **UNESCO/ONU**
 
 Autor: Fabiola Rueda Segundo · Rol asignado en la simulación: **Equipo B: Estados Unidos (NIST AI RMF)** · Materia: Inteligencia Artificial y su Ética (MIA, Tecnológico Nacional de México, Tijuana)
 
-> Los pesos de cada delegación son una interpretación de los autores a partir de los documentos del tema; no son datos oficiales.
+> Los pesos de cada delegación son una interpretación de los autores a partir de los documentos del tema; y no son datos oficiales.
 
 ## Cómo funciona
 1. Ocho principios candidatos (P1–P8). Cada delegación les asigna un peso de 0 a 10.
